@@ -1,4 +1,4 @@
-SELECT p.patient_name, d.provider_name
+SELECT UPPER(p.patient_name), UPPER(d.provider_name)
 FROM patients p
 LEFT JOIN visits v
 ON p.patient_id = v.patient_id
