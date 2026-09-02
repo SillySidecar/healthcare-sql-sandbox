@@ -1,0 +1,6 @@
+SELECT p.patient_name, d.provider_name
+FROM patients p
+LEFT JOIN visits v
+ON p.patient_id = v.patient_id
+LEFT JOIN provider_directory d
+ON v.provider_id = d.provider_id
