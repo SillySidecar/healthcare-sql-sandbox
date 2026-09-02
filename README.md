@@ -19,3 +19,7 @@ This repository contains a PostgreSQL analytics sandbox designed to simulate cro
 ### 3. Insurance Denial Recovery Audit (`/queries/05_insurance_denials.sql`)
 * **Operational Goal:** Equips billing auditors with a high-priority worklist of rejected claims to fast-track financial appeals.
 * **Technical Execution:** Deploys an optimized `INNER JOIN` data bridge, cross-referencing completed outpatient clinical events against active `'Denied'` financial ledger states using explicit table aliasing.
+
+### 4. Multi-Table Encounter Mapping (/queries/06_encounter_join_layer.sql)
+* **Operational Goal:** Multi-table relational mapping architecture that pairs patient encounters with attending staff.
+* **Technical Execution:** Uses robust `LEFT JOIN` layers to prevent undocumented emergency admissions with missing provider IDs from being dropped from hospital operational reports.
