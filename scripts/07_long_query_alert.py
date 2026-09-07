@@ -1,6 +1,14 @@
+import os
 import psycopg2
-conn = psycopg2.connect(dbname = "healthcare-sql-sandbox",host = "localhost", port = "5432")
 
+# Python safely pulls the password from your local machine's memory
+conn = psycopg2.connect(
+    dbname = "healthcare-sql-sandbox",
+    host = "localhost",
+    port = "5432",
+    user = "postgres",
+    password = os.environ.get("DB_PASSWORD") 
+)
 cursor = conn.cursor()
 cursor.execute("""
 SELECT pid, query, state, now()-query_start AS run_time
