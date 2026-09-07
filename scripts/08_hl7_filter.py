@@ -12,4 +12,4 @@ if reader[0:3] == "PV1":
     print(fields[2], fields[3])
 
 else:
-  print(f"Alert This is not the Patient Visit Line!)
+  print(f"Alert This is not the Patient Visit Line!")
