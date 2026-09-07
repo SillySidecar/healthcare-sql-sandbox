@@ -13,10 +13,10 @@ AND pid <> pg_backend_pid()
 rows = cursor.fetchall() 
 
 if rows:
-for row in rows:
-print(f"Alert: {row[0]} {row[1]} {row [2]} {row[3]}")
+  for row in rows:
+    print(f"Alert: {row[0]} {row[1]} {row [2]} {row[3]}")
 else:
-print("System performance is stable")
+  print("System performance is stable")
 
 cursor.close()
 conn.close()
